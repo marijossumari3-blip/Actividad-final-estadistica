@@ -1,0 +1,119 @@
+# ACTIVIDAD FINAL
+
+## Análisis estadístico de actividad física y salud
+
+**Curso:** Sistematización y Métodos Estadísticos
+
+## Objetivo
+
+Aplicar los conocimientos adquiridos durante el curso mediante el análisis estadístico de una base de datos relacionada con la actividad física, la calidad del sueño y los indicadores de salud.
+
+## 1. Descripción del conjunto de datos
+
+La base de datos contiene información de 90 participantes. Se analizarán variables relacionadas con la edad, el sexo, el nivel de actividad física, la calidad del sueño, la circunferencia abdominal y los niveles de glucosa en ayunas.
+
+### Interpretación del análisis descriptivo
+
+La base de datos estuvo conformada por 90 participantes y no presentó datos faltantes. La edad promedio fue de 36.98 años. La circunferencia abdominal tuvo un promedio de 88.21 cm y la glucosa en ayunas presentó un promedio de 94.85 mg/dL.
+
+Respecto al sexo, el 51.1 % de los participantes fueron hombres y el 48.9 % mujeres. En cuanto a la actividad física, los tres grupos estuvieron distribuidos de manera equitativa, con 30 participantes cada uno. Finalmente, el 62.2 % presentó una calidad del sueño buena, mientras que el 37.8 % presentó una calidad regular.
+
+## 2. Preguntas de investigación
+
+El presente análisis busca responder las siguientes preguntas:
+
+1.  ¿Existe asociación entre el nivel de actividad física y la calidad del sueño?
+
+2.  ¿Existen diferencias en los niveles de glucosa según el nivel de actividad física?
+
+3.  ¿La circunferencia abdominal permite predecir los niveles de glucosa en ayunas?
+
+## 3. Planteamiento de hipótesis
+
+**Pregunta 1: Asociación entre actividad física y calidad del sueño**
+
+- H0: No existe asociación entre el nivel de actividad física y la calidad del sueño.
+
+- H1: Existe asociación entre el nivel de actividad física y la calidad del sueño.
+
+**Pregunta 2: Diferencias en los niveles de glucosa**
+
+- H0: Los niveles medios de glucosa son iguales en los tres niveles de actividad física.
+
+- H1: Al menos uno de los niveles de actividad física presenta un promedio de glucosa diferente.
+
+**Pregunta 3: Predicción de glucosa mediante circunferencia abdominal**
+
+- H0: La circunferencia abdominal no presenta una relación lineal significativa con los niveles de glucosa en ayunas.
+
+- H1: La circunferencia abdominal presenta una relación lineal significativa con los niveles de glucosa en ayunas.
+
+Para todos los análisis se considerará un nivel de significancia de 0.05.
+
+## Selección y justificación de los métodos estadísticos
+
+Para responder las preguntas de investigación se seleccionaron tres métodos estadísticos, teniendo en cuenta el tipo de variables y los objetivos del análisis.
+
+**1. Prueba Chi-cuadrado de independencia**
+
+Se utilizará para determinar si existe asociación entre el nivel de actividad física y la calidad del sueño. Se eligió porque ambas variables son cualitativas y permite comparar sus frecuencias.
+
+**2. Análisis de varianza (ANOVA) de un factor**
+
+Se utilizará para comparar los niveles medios de glucosa en ayunas entre los tres grupos de actividad física: baja, moderada y alta. Se eligió porque permite comparar los promedios de una variable cuantitativa entre varios grupos independientes.
+
+**3. Regresión lineal simple**
+
+Se utilizará para evaluar si la circunferencia abdominal permite predecir los niveles de glucosa en ayunas. Se eligió porque ambas variables son cuantitativas y permite estudiar la relación lineal entre ellas.
+
+Para cada método se evaluarán los supuestos estadísticos correspondientes antes de interpretar sus resultados.
+
+#### Interpretación de la prueba Chi-cuadrado
+
+Los resultados de la prueba Chi-cuadrado mostraron un valor de 7.1849, con 2 grados de libertad y un valor p de 0.02753. Debido a que el valor p es menor que el nivel de significancia de 0.05, se rechaza la hipótesis nula y se acepta que existe evidencia estadística de una asociación entre el nivel de actividad física y la calidad del sueño.
+
+Además, las frecuencias esperadas fueron mayores que 5, por lo que se cumple este supuesto de la prueba. Se concluye que ambas variables presentan una asociación estadísticamente significativa, aunque este resultado no demuestra una relación de causa y efecto.
+
+#### Interpretación de los resultados del ANOVA
+
+El análisis de varianza presentó un estadístico F de 2.674 y un valor p de 0.0746. Debido a que el valor p es mayor que el nivel de significancia de 0.05, no se rechaza la hipótesis nula. Por lo tanto, no se encontraron diferencias estadísticamente significativas en los niveles medios de glucosa en ayunas entre los participantes con actividad física baja, moderada y alta.
+
+Respecto a los supuestos, la prueba de Shapiro-Wilk presentó un valor p de 0.9000 y la prueba de Levene un valor p de 0.415. Ambos resultados son mayores que 0.05, por lo que no se encontró evidencia estadística de incumplimiento de la normalidad de los residuos ni de la homogeneidad de varianzas.
+
+#### Interpretación de los resultados de la regresión lineal
+
+Los resultados del modelo de regresión lineal simple mostraron una relación positiva y estadísticamente significativa entre la circunferencia abdominal y los niveles de glucosa en ayunas, con un coeficiente de 0.4758 y un valor p de 0.00002145.
+
+Esto significa que, por cada centímetro adicional de circunferencia abdominal, el modelo estima un incremento promedio de 0.4758 mg/dL en la glucosa en ayunas.
+
+El coeficiente de determinación R² fue de 0.1864, lo que indica que la circunferencia abdominal explica el 18.64 % de la variabilidad de los niveles de glucosa. Por lo tanto, el modelo presenta capacidad predictiva estadísticamente significativa, aunque limitada.
+
+En cuanto a los supuestos, la prueba de Shapiro-Wilk presentó un valor p de 0.7461 y la prueba de Breusch-Pagan un valor p de 0.6046. Ambos resultados son mayores que 0.05, por lo que no se encontró evidencia estadística de incumplimiento de la normalidad de los residuos ni de homocedasticidad.
+
+Se concluye que la circunferencia abdominal es una variable predictora significativa de la glucosa en ayunas en esta muestra, aunque no explica por sí sola toda su variabilidad.
+
+Interpretación de los gráficos
+
+El primer gráfico muestra que los participantes con actividad física alta presentan una mayor frecuencia de buena calidad del sueño. En cambio, en el grupo de actividad física baja se observa una mayor frecuencia de calidad del sueño regular.
+
+El segundo gráfico permite comparar la distribución de los niveles de glucosa entre los tres grupos de actividad física. Se observan algunas diferencias en las medianas, aunque estas no fueron estadísticamente significativas según los resultados del ANOVA.
+
+El tercer gráfico muestra una tendencia positiva entre la circunferencia abdominal y los niveles de glucosa en ayunas. Esto coincide con los resultados de la regresión lineal, que identificó una relación estadísticamente significativa entre ambas variables.
+
+Interpretación estadística y biológica de los resultados
+
+Los resultados obtenidos muestran que existe una asociación estadísticamente significativa entre el nivel de actividad física y la calidad del sueño. Se observó que los participantes con actividad física alta presentaron una mayor frecuencia de buena calidad del sueño.
+
+En relación con la glucosa, no se encontraron diferencias estadísticamente significativas entre los tres niveles de actividad física. Aunque los promedios fueron diferentes, estas variaciones no fueron suficientes para demostrar una diferencia estadística.
+
+Por otro lado, la circunferencia abdominal presentó una relación positiva y significativa con los niveles de glucosa en ayunas. Desde el punto de vista biológico, este resultado es compatible con la relación entre la acumulación de grasa abdominal y los cambios metabólicos. Sin embargo, el modelo explica solamente una parte de la variación de la glucosa, por lo que también pueden intervenir otros factores.
+
+Conclusiones
+
+1.  Se encontró una asociación estadísticamente significativa entre el nivel de actividad física y la calidad del sueño, observándose una mayor frecuencia de buena calidad del sueño en los participantes con actividad física alta.
+
+2.  No se encontraron diferencias estadísticamente significativas en los niveles medios de glucosa en ayunas entre los grupos de actividad física baja, moderada y alta.
+
+3.  La circunferencia abdominal presentó una relación positiva y significativa con los niveles de glucosa en ayunas. El modelo de regresión explicó el 18.64 % de su variabilidad, por lo que su capacidad predictiva fue limitada.
+
+4.  En general, el análisis permitió identificar asociaciones entre algunas variables relacionadas con la actividad física y la salud, aunque los resultados no permiten establecer relaciones de causa y efecto.
